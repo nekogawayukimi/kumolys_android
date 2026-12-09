@@ -69,3 +69,8 @@ input { font: inherit; -webkit-user-select: text; user-select: text; }
 .files li span:first-child { flex: 1; color: #e8eefb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .spin { display: inline-block; width: 14px; height: 14px; border: 2px solid #6c82aa; border-top-color: transparent; border-radius: 50%; animation: s 0.8s linear infinite; vertical-align: -2px; }
 @keyframes s { to { transform: rotate(360deg); } }
+
+/* Tablette : contenu centré, pas étiré sur toute la largeur. */
+@media (min-width: 840px) {
+  main, .top { max-width: 760px; margin-left: auto; margin-right: auto; width: 100%; box-sizing: border-box; }
+}
