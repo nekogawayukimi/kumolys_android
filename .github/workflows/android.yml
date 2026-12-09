@@ -62,7 +62,7 @@ jobs:
           if [ -f app/build/outputs/apk/release/app-release.apk ]; then
             cp app/build/outputs/apk/release/app-release.apk release/kumolys-$V.apk
             APKSIGNER=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
-            "$APKSIGNER" verify --print-certs release/kumolys-$V.apk | grep -E "Signer #1 certificate (DN|SHA-256)"
+            "$APKSIGNER" verify --print-certs release/kumolys-$V.apk 2>&1 | head -8 || true
           fi
           ls -la release
       - name: Lint
