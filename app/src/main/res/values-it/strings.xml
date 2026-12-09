@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">File</string>
+    <string name="channel_mentions">Menzioni e co-modifica</string>
+    <string name="channel_other">Altre notifiche</string>
+    <string name="channel_service">Connessione per le notifiche</string>
+    <string name="channel_uploads">Invii</string>
+    <string name="action_mark_read">Segna come letto</string>
+    <string name="app_files">File</string>
+    <string name="service_connected">Connesso a %1$s per ricevere le notifiche</string>
+    <string name="lock_title">Kumolys è bloccato</string>
+    <string name="lock_subtitle">Impronta, volto o codice del telefono</string>
+    <string name="unlock">Sblocca</string>
+    <string name="offline_title">%1$s non è raggiungibile</string>
+    <string name="offline_text">Nessuna rete o server fermo. Kumolys riprova da solo e riprende da dove eri.</string>
+    <string name="offline_cert_title">Certificato di %1$s non riconosciuto</string>
+    <string name="offline_cert_text">Se il tuo Kumolys usa un proprio certificato, installalo in Impostazioni › Sicurezza › Crittografia e credenziali, poi riprova.</string>
+    <string name="retry">Riprova</string>
+    <string name="app_settings">Impostazioni dell’app</string>
+    <string name="no_app">Nessuna app può aprirlo.</string>
+    <string name="saved_to_downloads">«%1$s» salvato in Download/Kumolys</string>
+    <string name="save_failed">Impossibile salvare.</string>
+    <string name="preparing">Preparazione di «%1$s»…</string>
+    <string name="send_to">Invia a</string>
+    <string name="open_with">Apri con</string>
+    <string name="download_failed">Download non riuscito.</string>
+    <string name="downloading">Download di «%1$s»…</string>
+    <string name="retry_after_permission">Consenti l’accesso alla memoria, poi riprova.</string>
+    <string name="share_to_files">Kumolys · File</string>
+    <string name="shared_text_name">Testo condiviso</string>
+    <string name="mail_too_big">Allegati troppo grandi: massimo 25 MB. Inviali piuttosto a File.</string>
+    <string name="share_failed">Impossibile condividere.</string>
+    <string name="upload_title">Invio a Kumolys</string>
+    <string name="upload_progress">%1$d di %2$d · %3$s</string>
+    <string name="photos_sending">Invio delle foto</string>
+    <string name="photos_progress">%1$d di %2$d</string>
+    <string name="qr_hint">Inquadra il codice QR mostrato in Kumolys, Impostazioni › Dispositivi connessi.</string>
+    <string name="qr_camera_failed">Fotocamera non disponibile.</string>
+    <string name="shortcut_files">File</string>
+    <string name="shortcut_new_mail">Nuovo messaggio</string>
+    <plurals name="upload_started">
+        <item quantity="one">Invio di %d file a Kumolys…</item>
+        <item quantity="other">Invio di %d file a Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d file inviato a Kumolys</item>
+        <item quantity="other">%d file inviati a Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">Impossibile inviare %d file</item>
+        <item quantity="other">Impossibile inviare %d file</item>
+    </plurals>
+</resources>

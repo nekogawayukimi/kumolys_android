@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">ファイル</string>
+    <string name="channel_mentions">メンションと共同編集</string>
+    <string name="channel_other">その他の通知</string>
+    <string name="channel_service">通知用の接続</string>
+    <string name="channel_uploads">アップロード</string>
+    <string name="action_mark_read">既読にする</string>
+    <string name="app_files">ファイル</string>
+    <string name="service_connected">通知を受け取るため %1$s に接続中</string>
+    <string name="lock_title">Kumolys はロックされています</string>
+    <string name="lock_subtitle">指紋、顔、または端末の PIN</string>
+    <string name="unlock">ロック解除</string>
+    <string name="offline_title">%1$s に接続できません</string>
+    <string name="offline_text">ネットワークがないか、サーバーが停止しています。Kumolys は自動で再試行し、続きから再開します。</string>
+    <string name="offline_cert_title">%1$s の証明書は信頼されていません</string>
+    <string name="offline_cert_text">Kumolys が独自の証明書を使っている場合は、設定 › セキュリティ › 暗号化と認証情報 でインストールしてから再試行してください。</string>
+    <string name="retry">再試行</string>
+    <string name="app_settings">アプリの設定</string>
+    <string name="no_app">これを開けるアプリがありません。</string>
+    <string name="saved_to_downloads">「%1$s」をダウンロード/Kumolys に保存しました</string>
+    <string name="save_failed">保存できませんでした。</string>
+    <string name="preparing">「%1$s」を準備中…</string>
+    <string name="send_to">送信先</string>
+    <string name="open_with">アプリで開く</string>
+    <string name="download_failed">ダウンロードできませんでした。</string>
+    <string name="downloading">「%1$s」をダウンロード中…</string>
+    <string name="retry_after_permission">ストレージへのアクセスを許可してから、もう一度お試しください。</string>
+    <string name="share_to_files">Kumolys · ファイル</string>
+    <string name="shared_text_name">共有テキスト</string>
+    <string name="mail_too_big">添付ファイルが大きすぎます（最大 25 MB）。ファイルに送ってください。</string>
+    <string name="share_failed">共有できませんでした。</string>
+    <string name="upload_title">Kumolys にアップロード中</string>
+    <string name="upload_progress">%1$d / %2$d · %3$s</string>
+    <string name="photos_sending">写真をアップロード中</string>
+    <string name="photos_progress">%1$d / %2$d</string>
+    <string name="qr_hint">Kumolys の 設定 › 接続済みデバイス に表示される QR コードに向けてください。</string>
+    <string name="qr_camera_failed">カメラを使用できません。</string>
+    <string name="shortcut_files">ファイル</string>
+    <string name="shortcut_new_mail">新規メッセージ</string>
+    <plurals name="upload_started">
+        <item quantity="other">%d 件のファイルを Kumolys にアップロード中…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="other">%d 件のファイルを Kumolys にアップロードしました</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="other">%d 件のファイルをアップロードできませんでした</item>
+    </plurals>
+</resources>

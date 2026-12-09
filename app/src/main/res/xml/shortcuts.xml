@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Appui long sur l'icône : Fichiers, Nouveau message, Cal, Substation (liens « <app>:<cible> »). -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_files"
+        android:shortcutId="files"
+        android:shortcutShortLabel="@string/shortcut_files">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="kumolys://open/files%3A"
+            android:targetClass="app.kumolys.cloud.MainActivity"
+            android:targetPackage="app.kumolys.cloud" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_mail"
+        android:shortcutId="mail"
+        android:shortcutShortLabel="@string/shortcut_new_mail">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="kumolys://open/mail%3Amailto%3A"
+            android:targetClass="app.kumolys.cloud.MainActivity"
+            android:targetPackage="app.kumolys.cloud" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_cal"
+        android:shortcutId="cal"
+        android:shortcutShortLabel="@string/shortcut_cal">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="kumolys://open/cal%3A"
+            android:targetClass="app.kumolys.cloud.MainActivity"
+            android:targetPackage="app.kumolys.cloud" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_substation"
+        android:shortcutId="substation"
+        android:shortcutShortLabel="@string/shortcut_substation">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="kumolys://open/substation%3A"
+            android:targetClass="app.kumolys.cloud.MainActivity"
+            android:targetPackage="app.kumolys.cloud" />
+    </shortcut>
+</shortcuts>

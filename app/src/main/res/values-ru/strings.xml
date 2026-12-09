@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">Файлы</string>
+    <string name="channel_mentions">Упоминания и совместное редактирование</string>
+    <string name="channel_other">Другие уведомления</string>
+    <string name="channel_service">Подключение для уведомлений</string>
+    <string name="channel_uploads">Отправка</string>
+    <string name="action_mark_read">Отметить как прочитанное</string>
+    <string name="app_files">Файлы</string>
+    <string name="service_connected">Подключено к %1$s для получения уведомлений</string>
+    <string name="lock_title">Kumolys заблокирован</string>
+    <string name="lock_subtitle">Отпечаток, лицо или код телефона</string>
+    <string name="unlock">Разблокировать</string>
+    <string name="offline_title">%1$s недоступен</string>
+    <string name="offline_text">Нет сети, или сервер остановлен. Kumolys сам повторит попытку и вернётся туда, где вы были.</string>
+    <string name="offline_cert_title">Сертификат %1$s не распознан</string>
+    <string name="offline_cert_text">Если ваш Kumolys использует свой сертификат, установите его в Настройки › Безопасность › Шифрование и учётные данные и повторите попытку.</string>
+    <string name="retry">Повторить</string>
+    <string name="app_settings">Настройки приложения</string>
+    <string name="no_app">Нет приложения, чтобы открыть это.</string>
+    <string name="saved_to_downloads">«%1$s» сохранён в Загрузки/Kumolys</string>
+    <string name="save_failed">Не удалось сохранить.</string>
+    <string name="preparing">Подготовка «%1$s»…</string>
+    <string name="send_to">Отправить в</string>
+    <string name="open_with">Открыть с помощью</string>
+    <string name="download_failed">Не удалось скачать.</string>
+    <string name="downloading">Скачивание «%1$s»…</string>
+    <string name="retry_after_permission">Разрешите доступ к хранилищу и повторите.</string>
+    <string name="share_to_files">Kumolys · Файлы</string>
+    <string name="shared_text_name">Общий текст</string>
+    <string name="mail_too_big">Вложения слишком большие: не более 25 МБ. Отправьте их лучше в Файлы.</string>
+    <string name="share_failed">Не удалось поделиться.</string>
+    <string name="upload_title">Отправка в Kumolys</string>
+    <string name="upload_progress">%1$d из %2$d · %3$s</string>
+    <string name="photos_sending">Отправка фото</string>
+    <string name="photos_progress">%1$d из %2$d</string>
+    <string name="qr_hint">Наведите камеру на QR-код в Kumolys, Настройки › Подключённые устройства.</string>
+    <string name="qr_camera_failed">Камера недоступна.</string>
+    <string name="shortcut_files">Файлы</string>
+    <string name="shortcut_new_mail">Новое письмо</string>
+    <plurals name="upload_started">
+        <item quantity="one">Отправка %d файла в Kumolys…</item>
+        <item quantity="few">Отправка %d файлов в Kumolys…</item>
+        <item quantity="many">Отправка %d файлов в Kumolys…</item>
+        <item quantity="other">Отправка %d файла в Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d файл отправлен в Kumolys</item>
+        <item quantity="few">%d файла отправлены в Kumolys</item>
+        <item quantity="many">%d файлов отправлено в Kumolys</item>
+        <item quantity="other">%d файла отправлено в Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">Не удалось отправить %d файл</item>
+        <item quantity="few">Не удалось отправить %d файла</item>
+        <item quantity="many">Не удалось отправить %d файлов</item>
+        <item quantity="other">Не удалось отправить %d файла</item>
+    </plurals>
+</resources>

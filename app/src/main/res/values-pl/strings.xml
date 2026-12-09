@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">Pliki</string>
+    <string name="channel_mentions">Wzmianki i współedycja</string>
+    <string name="channel_other">Inne powiadomienia</string>
+    <string name="channel_service">Połączenie dla powiadomień</string>
+    <string name="channel_uploads">Wysyłanie</string>
+    <string name="action_mark_read">Oznacz jako przeczytane</string>
+    <string name="app_files">Pliki</string>
+    <string name="service_connected">Połączono z %1$s, aby otrzymywać powiadomienia</string>
+    <string name="lock_title">Kumolys jest zablokowany</string>
+    <string name="lock_subtitle">Odcisk palca, twarz lub kod telefonu</string>
+    <string name="unlock">Odblokuj</string>
+    <string name="offline_title">%1$s jest nieosiągalny</string>
+    <string name="offline_text">Brak sieci lub serwer zatrzymany. Kumolys sam ponawia próby i wraca tam, gdzie skończyłeś.</string>
+    <string name="offline_cert_title">Certyfikat %1$s nierozpoznany</string>
+    <string name="offline_cert_text">Jeśli Twój Kumolys używa własnego certyfikatu, zainstaluj go w Ustawienia › Bezpieczeństwo › Szyfrowanie i dane logowania, a potem spróbuj ponownie.</string>
+    <string name="retry">Spróbuj ponownie</string>
+    <string name="app_settings">Ustawienia aplikacji</string>
+    <string name="no_app">Żadna aplikacja nie może tego otworzyć.</string>
+    <string name="saved_to_downloads">„%1$s” zapisano w Pobrane/Kumolys</string>
+    <string name="save_failed">Nie udało się zapisać.</string>
+    <string name="preparing">Przygotowywanie „%1$s”…</string>
+    <string name="send_to">Wyślij do</string>
+    <string name="open_with">Otwórz za pomocą</string>
+    <string name="download_failed">Nie udało się pobrać.</string>
+    <string name="downloading">Pobieranie „%1$s”…</string>
+    <string name="retry_after_permission">Zezwól na dostęp do pamięci i spróbuj ponownie.</string>
+    <string name="share_to_files">Kumolys · Pliki</string>
+    <string name="shared_text_name">Udostępniony tekst</string>
+    <string name="mail_too_big">Załączniki za duże: maksymalnie 25 MB. Wyślij je raczej do Plików.</string>
+    <string name="share_failed">Nie udało się udostępnić.</string>
+    <string name="upload_title">Wysyłanie do Kumolys</string>
+    <string name="upload_progress">%1$d z %2$d · %3$s</string>
+    <string name="photos_sending">Wysyłanie zdjęć</string>
+    <string name="photos_progress">%1$d z %2$d</string>
+    <string name="qr_hint">Wyceluj w kod QR w Kumolys, Ustawienia › Połączone urządzenia.</string>
+    <string name="qr_camera_failed">Aparat niedostępny.</string>
+    <string name="shortcut_files">Pliki</string>
+    <string name="shortcut_new_mail">Nowa wiadomość</string>
+    <plurals name="upload_started">
+        <item quantity="one">Wysyłanie %d pliku do Kumolys…</item>
+        <item quantity="few">Wysyłanie %d plików do Kumolys…</item>
+        <item quantity="many">Wysyłanie %d plików do Kumolys…</item>
+        <item quantity="other">Wysyłanie %d pliku do Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">Wysłano %d plik do Kumolys</item>
+        <item quantity="few">Wysłano %d pliki do Kumolys</item>
+        <item quantity="many">Wysłano %d plików do Kumolys</item>
+        <item quantity="other">Wysłano %d pliku do Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">Nie udało się wysłać %d pliku</item>
+        <item quantity="few">Nie udało się wysłać %d plików</item>
+        <item quantity="many">Nie udało się wysłać %d plików</item>
+        <item quantity="other">Nie udało się wysłać %d pliku</item>
+    </plurals>
+</resources>

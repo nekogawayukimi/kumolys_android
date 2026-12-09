@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kumolys</string>
+    <string name="channel_mail">Mail</string>
+    <string name="channel_cal">Cal</string>
+    <string name="channel_files">Fichiers</string>
+    <string name="channel_mentions">Mentions et co-édition</string>
+    <string name="channel_other">Autres notifications</string>
+    <string name="channel_service">Connexion pour les notifications</string>
+    <string name="channel_uploads">Envois</string>
+    <string name="action_mark_read">Marquer comme lu</string>
+    <string name="app_files">Fichiers</string>
+    <string name="service_connected">Connecté à %1$s pour recevoir les notifications</string>
+    <string name="lock_title">Kumolys est verrouillé</string>
+    <string name="lock_subtitle">Empreinte, visage ou code du téléphone</string>
+    <string name="unlock">Déverrouiller</string>
+    <string name="offline_title">%1$s est injoignable</string>
+    <string name="offline_text">Pas de réseau, ou serveur arrêté. Kumolys réessaie tout seul et reprend là où vous étiez.</string>
+    <string name="offline_cert_title">Certificat de %1$s non reconnu</string>
+    <string name="offline_cert_text">Si votre Kumolys utilise son propre certificat, installez-le dans Paramètres › Sécurité › Chiffrement et identifiants, puis réessayez.</string>
+    <string name="retry">Réessayer</string>
+    <string name="app_settings">Réglages de l’app</string>
+    <string name="no_app">Aucune app ne sait ouvrir ceci.</string>
+    <string name="saved_to_downloads">« %1$s » enregistré dans Téléchargements/Kumolys</string>
+    <string name="save_failed">Enregistrement impossible.</string>
+    <string name="preparing">Préparation de « %1$s »…</string>
+    <string name="send_to">Envoyer vers</string>
+    <string name="open_with">Ouvrir avec</string>
+    <string name="download_failed">Téléchargement impossible.</string>
+    <string name="downloading">Téléchargement de « %1$s »…</string>
+    <string name="retry_after_permission">Autorisez l’accès au stockage, puis recommencez.</string>
+    <string name="share_to_files">Kumolys · Fichiers</string>
+    <string name="share_to_mail">Kumolys · Mail</string>
+    <string name="shared_text_name">Texte partagé</string>
+    <string name="mail_too_big">Pièces jointes trop lourdes : 25 Mo au plus. Envoyez-les plutôt dans Fichiers.</string>
+    <string name="share_failed">Partage impossible.</string>
+    <string name="upload_title">Envoi dans Kumolys</string>
+    <string name="upload_progress">%1$d sur %2$d · %3$s</string>
+    <string name="photos_sending">Envoi des photos</string>
+    <string name="photos_progress">%1$d sur %2$d</string>
+    <string name="qr_hint">Visez le code QR affiché dans Kumolys, Réglages › Appareils connectés.</string>
+    <string name="qr_camera_failed">Appareil photo indisponible.</string>
+    <string name="shortcut_files">Fichiers</string>
+    <string name="shortcut_new_mail">Nouveau message</string>
+    <string name="shortcut_cal">Cal</string>
+    <string name="shortcut_substation">Substation</string>
+    <plurals name="upload_started">
+        <item quantity="one">Envoi de %d fichier dans Kumolys…</item>
+        <item quantity="other">Envoi de %d fichiers dans Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d fichier envoyé dans Kumolys</item>
+        <item quantity="other">%d fichiers envoyés dans Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">%d fichier n’a pas pu être envoyé</item>
+        <item quantity="other">%d fichiers n’ont pas pu être envoyés</item>
+    </plurals>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">Files</string>
+    <string name="channel_mentions">Mentions and co-editing</string>
+    <string name="channel_other">Other notifications</string>
+    <string name="channel_service">Connection for notifications</string>
+    <string name="channel_uploads">Uploads</string>
+    <string name="action_mark_read">Mark as read</string>
+    <string name="app_files">Files</string>
+    <string name="service_connected">Connected to %1$s to receive notifications</string>
+    <string name="lock_title">Kumolys is locked</string>
+    <string name="lock_subtitle">Fingerprint, face or phone PIN</string>
+    <string name="unlock">Unlock</string>
+    <string name="offline_title">%1$s can’t be reached</string>
+    <string name="offline_text">No network, or the server is down. Kumolys keeps trying and picks up where you left off.</string>
+    <string name="offline_cert_title">%1$s certificate not trusted</string>
+    <string name="offline_cert_text">If your Kumolys uses its own certificate, install it in Settings › Security › Encryption &amp; credentials, then try again.</string>
+    <string name="retry">Try again</string>
+    <string name="app_settings">App settings</string>
+    <string name="no_app">No app can open this.</string>
+    <string name="saved_to_downloads">“%1$s” saved to Downloads/Kumolys</string>
+    <string name="save_failed">Couldn’t save.</string>
+    <string name="preparing">Preparing “%1$s”…</string>
+    <string name="send_to">Send to</string>
+    <string name="open_with">Open with</string>
+    <string name="download_failed">Download failed.</string>
+    <string name="downloading">Downloading “%1$s”…</string>
+    <string name="retry_after_permission">Allow storage access, then try again.</string>
+    <string name="share_to_files">Kumolys · Files</string>
+    <string name="shared_text_name">Shared text</string>
+    <string name="mail_too_big">Attachments too large: 25 MB at most. Send them to Files instead.</string>
+    <string name="share_failed">Couldn’t share.</string>
+    <string name="upload_title">Uploading to Kumolys</string>
+    <string name="upload_progress">%1$d of %2$d · %3$s</string>
+    <string name="photos_sending">Uploading photos</string>
+    <string name="photos_progress">%1$d of %2$d</string>
+    <string name="qr_hint">Point at the QR code shown in Kumolys, Settings › Connected devices.</string>
+    <string name="qr_camera_failed">Camera unavailable.</string>
+    <string name="shortcut_files">Files</string>
+    <string name="shortcut_new_mail">New message</string>
+    <plurals name="upload_started">
+        <item quantity="one">Uploading %d file to Kumolys…</item>
+        <item quantity="other">Uploading %d files to Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d file uploaded to Kumolys</item>
+        <item quantity="other">%d files uploaded to Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">%d file couldn’t be uploaded</item>
+        <item quantity="other">%d files couldn’t be uploaded</item>
+    </plurals>
+</resources>

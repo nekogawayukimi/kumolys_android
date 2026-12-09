@@ -1,0 +1,4 @@
+// Kumolys pour Android : une seule app (module :app), en Java, sans AndroidX.
+plugins {
+    id 'com.android.application' version '9.4.1' apply false
+}

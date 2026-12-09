@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">Soubory</string>
+    <string name="channel_mentions">Zmínky a společné úpravy</string>
+    <string name="channel_other">Další oznámení</string>
+    <string name="channel_service">Připojení pro oznámení</string>
+    <string name="channel_uploads">Odesílání</string>
+    <string name="action_mark_read">Označit jako přečtené</string>
+    <string name="app_files">Soubory</string>
+    <string name="service_connected">Připojeno k %1$s kvůli oznámením</string>
+    <string name="lock_title">Kumolys je zamčený</string>
+    <string name="lock_subtitle">Otisk prstu, obličej nebo kód telefonu</string>
+    <string name="unlock">Odemknout</string>
+    <string name="offline_title">%1$s je nedostupný</string>
+    <string name="offline_text">Bez sítě nebo je server zastavený. Kumolys to sám zkouší znovu a naváže, kde jste skončili.</string>
+    <string name="offline_cert_title">Certifikát %1$s není důvěryhodný</string>
+    <string name="offline_cert_text">Pokud váš Kumolys používá vlastní certifikát, nainstalujte ho v Nastavení › Zabezpečení › Šifrování a identifikační údaje a zkuste to znovu.</string>
+    <string name="retry">Zkusit znovu</string>
+    <string name="app_settings">Nastavení aplikace</string>
+    <string name="no_app">Žádná aplikace to neumí otevřít.</string>
+    <string name="saved_to_downloads">„%1$s“ uloženo do Stažené/Kumolys</string>
+    <string name="save_failed">Uložení se nezdařilo.</string>
+    <string name="preparing">Příprava „%1$s“…</string>
+    <string name="send_to">Odeslat do</string>
+    <string name="open_with">Otevřít v</string>
+    <string name="download_failed">Stažení se nezdařilo.</string>
+    <string name="downloading">Stahování „%1$s“…</string>
+    <string name="retry_after_permission">Povolte přístup k úložišti a zkuste to znovu.</string>
+    <string name="share_to_files">Kumolys · Soubory</string>
+    <string name="shared_text_name">Sdílený text</string>
+    <string name="mail_too_big">Přílohy jsou příliš velké: nejvýše 25 MB. Pošlete je raději do Souborů.</string>
+    <string name="share_failed">Sdílení se nezdařilo.</string>
+    <string name="upload_title">Odesílání do Kumolys</string>
+    <string name="upload_progress">%1$d z %2$d · %3$s</string>
+    <string name="photos_sending">Odesílání fotek</string>
+    <string name="photos_progress">%1$d z %2$d</string>
+    <string name="qr_hint">Namiřte na QR kód v Kumolys, Nastavení › Připojená zařízení.</string>
+    <string name="qr_camera_failed">Fotoaparát není dostupný.</string>
+    <string name="shortcut_files">Soubory</string>
+    <string name="shortcut_new_mail">Nová zpráva</string>
+    <plurals name="upload_started">
+        <item quantity="one">Odesílání %d souboru do Kumolys…</item>
+        <item quantity="few">Odesílání %d souborů do Kumolys…</item>
+        <item quantity="many">Odesílání %d souboru do Kumolys…</item>
+        <item quantity="other">Odesílání %d souborů do Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d soubor odeslán do Kumolys</item>
+        <item quantity="few">%d soubory odeslány do Kumolys</item>
+        <item quantity="many">%d souboru odesláno do Kumolys</item>
+        <item quantity="other">%d souborů odesláno do Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">%d soubor se nepodařilo odeslat</item>
+        <item quantity="few">%d soubory se nepodařilo odeslat</item>
+        <item quantity="many">%d souboru se nepodařilo odeslat</item>
+        <item quantity="other">%d souborů se nepodařilo odeslat</item>
+    </plurals>
+</resources>

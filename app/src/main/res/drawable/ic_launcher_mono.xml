@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône à thème (Android 13 et plus) : le nuage du logo, au centre de la zone sûre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="30" android:translateY="30" android:scaleX="2" android:scaleY="2">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M6.5,19H17.5A4,4 0,0 0,17.6 11A5.5,5.5 0,0 0,7 9.6A4.7,4.7 0,0 0,6.5 19Z" />
+    </group>
+</vector>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">Fájlok</string>
+    <string name="channel_mentions">Említések és közös szerkesztés</string>
+    <string name="channel_other">Egyéb értesítések</string>
+    <string name="channel_service">Kapcsolat az értesítésekhez</string>
+    <string name="channel_uploads">Feltöltések</string>
+    <string name="action_mark_read">Megjelölés olvasottként</string>
+    <string name="app_files">Fájlok</string>
+    <string name="service_connected">Csatlakozva: %1$s, az értesítésekhez</string>
+    <string name="lock_title">A Kumolys zárolva van</string>
+    <string name="lock_subtitle">Ujjlenyomat, arc vagy a telefon kódja</string>
+    <string name="unlock">Feloldás</string>
+    <string name="offline_title">A(z) %1$s nem érhető el</string>
+    <string name="offline_text">Nincs hálózat, vagy a kiszolgáló leállt. A Kumolys magától újrapróbálja, és ott folytatja, ahol abbahagyta.</string>
+    <string name="offline_cert_title">A(z) %1$s tanúsítványa nem megbízható</string>
+    <string name="offline_cert_text">Ha a Kumolys saját tanúsítványt használ, telepítse a Beállítások › Biztonság › Titkosítás és hitelesítési adatok menüben, majd próbálja újra.</string>
+    <string name="retry">Újra</string>
+    <string name="app_settings">Alkalmazás beállításai</string>
+    <string name="no_app">Egyik alkalmazás sem tudja megnyitni.</string>
+    <string name="saved_to_downloads">„%1$s” mentve: Letöltések/Kumolys</string>
+    <string name="save_failed">A mentés nem sikerült.</string>
+    <string name="preparing">„%1$s” előkészítése…</string>
+    <string name="send_to">Küldés ide</string>
+    <string name="open_with">Megnyitás ezzel</string>
+    <string name="download_failed">A letöltés nem sikerült.</string>
+    <string name="downloading">„%1$s” letöltése…</string>
+    <string name="retry_after_permission">Engedélyezze a tárhely elérését, majd próbálja újra.</string>
+    <string name="share_to_files">Kumolys · Fájlok</string>
+    <string name="shared_text_name">Megosztott szöveg</string>
+    <string name="mail_too_big">Túl nagy mellékletek: legfeljebb 25 MB. Küldje inkább a Fájlokba.</string>
+    <string name="share_failed">A megosztás nem sikerült.</string>
+    <string name="upload_title">Feltöltés a Kumolysba</string>
+    <string name="upload_progress">%1$d / %2$d · %3$s</string>
+    <string name="photos_sending">Fotók feltöltése</string>
+    <string name="photos_progress">%1$d / %2$d</string>
+    <string name="qr_hint">Irányítsa a kamerát a Kumolys QR-kódjára: Beállítások › Csatlakoztatott eszközök.</string>
+    <string name="qr_camera_failed">A kamera nem érhető el.</string>
+    <string name="shortcut_files">Fájlok</string>
+    <string name="shortcut_new_mail">Új üzenet</string>
+    <plurals name="upload_started">
+        <item quantity="one">%d fájl feltöltése a Kumolysba…</item>
+        <item quantity="other">%d fájl feltöltése a Kumolysba…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="one">%d fájl feltöltve a Kumolysba</item>
+        <item quantity="other">%d fájl feltöltve a Kumolysba</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="one">%d fájlt nem sikerült feltölteni</item>
+        <item quantity="other">%d fájlt nem sikerült feltölteni</item>
+    </plurals>
+</resources>

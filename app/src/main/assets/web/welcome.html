@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kumolys</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top" id="topbar" hidden><button class="back" type="button" id="back">←</button><span class="t"></span></div>
+<main class="pad" style="padding-top:48px;min-height:100%;display:flex;flex-direction:column">
+  <img class="logo" src="logo.svg" alt="">
+  <h1 class="center" style="font-size:24px" data-t="Bienvenue sur Kumolys">Bienvenue sur Kumolys</h1>
+  <p class="center muted" style="margin:8px 0 30px" data-t="Entrez l’adresse de votre Kumolys pour commencer.">Entrez l’adresse de votre Kumolys pour commencer.</p>
+  <label class="lbl" for="addr" data-t="Adresse du serveur">Adresse du serveur</label>
+  <input class="fld" id="addr" type="url" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="km.exemple.fr">
+  <div id="status" style="margin:10px 4px 0;font-size:13.5px;min-height:20px"></div>
+  <div style="flex:1;min-height:40px"></div>
+  <button class="btn" id="go" type="button" disabled data-t="Continuer">Continuer</button>
+  <button type="button" id="qr" class="center" style="color:#8fb4ff;margin:18px 0 28px;font-size:14.5px" data-t="Scanner un code QR depuis Kumolys">Scanner un code QR depuis Kumolys</button>
+</main>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="welcome.js"></script>
+</body>
+</html>

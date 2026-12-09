@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_files">文件</string>
+    <string name="channel_mentions">提及与协同编辑</string>
+    <string name="channel_other">其他通知</string>
+    <string name="channel_service">通知连接</string>
+    <string name="channel_uploads">上传</string>
+    <string name="action_mark_read">标记为已读</string>
+    <string name="app_files">文件</string>
+    <string name="service_connected">已连接 %1$s 以接收通知</string>
+    <string name="lock_title">Kumolys 已锁定</string>
+    <string name="lock_subtitle">指纹、面容或手机密码</string>
+    <string name="unlock">解锁</string>
+    <string name="offline_title">无法连接 %1$s</string>
+    <string name="offline_text">没有网络或服务器已停止。Kumolys 会自动重试，并从你离开的地方继续。</string>
+    <string name="offline_cert_title">%1$s 的证书不受信任</string>
+    <string name="offline_cert_text">如果你的 Kumolys 使用自有证书，请在“设置 › 安全 › 加密与凭据”中安装后重试。</string>
+    <string name="retry">重试</string>
+    <string name="app_settings">应用设置</string>
+    <string name="no_app">没有可打开此内容的应用。</string>
+    <string name="saved_to_downloads">“%1$s”已保存到 下载/Kumolys</string>
+    <string name="save_failed">无法保存。</string>
+    <string name="preparing">正在准备“%1$s”…</string>
+    <string name="send_to">发送到</string>
+    <string name="open_with">打开方式</string>
+    <string name="download_failed">下载失败。</string>
+    <string name="downloading">正在下载“%1$s”…</string>
+    <string name="retry_after_permission">请允许访问存储空间后重试。</string>
+    <string name="share_to_files">Kumolys · 文件</string>
+    <string name="shared_text_name">共享的文本</string>
+    <string name="mail_too_big">附件过大：最多 25 MB。请改为发送到“文件”。</string>
+    <string name="share_failed">无法分享。</string>
+    <string name="upload_title">正在上传到 Kumolys</string>
+    <string name="upload_progress">第 %1$d 个，共 %2$d 个 · %3$s</string>
+    <string name="photos_sending">正在上传照片</string>
+    <string name="photos_progress">%1$d / %2$d</string>
+    <string name="qr_hint">对准 Kumolys“设置 › 已连接的设备”中显示的二维码。</string>
+    <string name="qr_camera_failed">相机不可用。</string>
+    <string name="shortcut_files">文件</string>
+    <string name="shortcut_new_mail">新邮件</string>
+    <plurals name="upload_started">
+        <item quantity="other">正在将 %d 个文件上传到 Kumolys…</item>
+    </plurals>
+    <plurals name="upload_done">
+        <item quantity="other">已将 %d 个文件上传到 Kumolys</item>
+    </plurals>
+    <plurals name="upload_failed">
+        <item quantity="other">%d 个文件上传失败</item>
+    </plurals>
+</resources>

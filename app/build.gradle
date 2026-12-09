@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'app.kumolys.cloud'
+    compileSdk = 37
+    defaultConfig {
+        applicationId 'app.kumolys.cloud'
+        minSdk = 26
+        targetSdk = 37
+        // 1.0.0 → 10000 (majeur × 10000 + mineur × 100 + correctif).
+        versionCode 10000
+        versionName '1.0.0'
+    }
+    buildFeatures {
+        buildConfig = true
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // APK signée par une clé locale (pas de Play Store), la même que Kumolys Substation pour
+    // Android : keystore.properties à la racine (jamais dans le dépôt) ou variables
+    // KUMOLYS_KEYSTORE, KUMOLYS_KEYSTORE_PASSWORD, KUMOLYS_KEY_ALIAS, KUMOLYS_KEY_PASSWORD.
+    def ks = new Properties()
+    def ksFile = rootProject.file('keystore.properties')
+    if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+    def ksPath = ks.getProperty('storeFile') ?: System.getenv('KUMOLYS_KEYSTORE')
+    signingConfigs {
+        if (ksPath) {
+            release {
+                storeFile file(ksPath)
+                storePassword ks.getProperty('storePassword') ?: System.getenv('KUMOLYS_KEYSTORE_PASSWORD')
+                keyAlias ks.getProperty('keyAlias') ?: (System.getenv('KUMOLYS_KEY_ALIAS') ?: 'kumolys-substation')
+                keyPassword ks.getProperty('keyPassword') ?: System.getenv('KUMOLYS_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            versionNameSuffix '-debug'
+        }
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (ksPath) signingConfig signingConfigs.release
+        }
+    }
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.zxing:core:3.5.3'
+}
