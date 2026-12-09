@@ -34,8 +34,9 @@ h1{font-size:22px;margin:24px 20px 4px}p{margin:0 20px 16px;opacity:.8}
 ]
   .map(([i, n]) => `<div class="app"><div>${i}</div>${n}</div>`)
   .join('')}</div><div id="bridge">…</div>
-<script>setTimeout(function(){var b=window.KumolysAndroid;document.getElementById('bridge').textContent=
-b?'Pont Android : app '+b.version:'Pont Android absent';},800);</script></body></html>`;
+<script>function show(){var b=window.KumolysAndroid;document.getElementById('bridge').textContent=
+b?'Pont Android : app '+b.version:'Pont Android absent';}show();
+window.addEventListener('kumolys:android-ready',show);setInterval(show,1000);</script></body></html>`;
 
 let devices = 0;
 createServer((req, res) => {
