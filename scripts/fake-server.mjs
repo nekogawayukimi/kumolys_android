@@ -35,7 +35,7 @@ h1{font-size:22px;margin:24px 20px 4px}p{margin:0 20px 16px;opacity:.8}
   .map(([i, n]) => `<div class="app"><div>${i}</div>${n}</div>`)
   .join('')}</div><div id="bridge">…</div>
 <script>setTimeout(function(){var b=window.KumolysAndroid;document.getElementById('bridge').textContent=
-b?'Pont Android : app '+b.version():'Pont Android absent';},800);</script></body></html>`;
+b?'Pont Android : app '+b.version:'Pont Android absent';},800);</script></body></html>`;
 
 let devices = 0;
 createServer((req, res) => {
@@ -45,7 +45,7 @@ createServer((req, res) => {
   if (p === '/api/v1/health') return json(res, 200, { status: 'ok', version: '1.1.0' });
   if (p === '/api/v1/auth/me') return json(res, 200, { user: { id: 1, username: 'essai' } });
   if (p === '/api/v1/me/devices/android' && req.method === 'POST')
-    return json(res, 201, { id: ++devices, token: `kmd_essai${devices}` });
+    return json(res, 201, { id: ++devices, token: `kmd_${'essai'.padEnd(42, 'x')}${devices}` });
   if (p === '/api/v1/notifications')
     return json(res, 200, {
       items: [
